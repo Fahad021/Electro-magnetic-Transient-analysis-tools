@@ -1,4 +1,4 @@
-# Electro-magnetic-Transient-analysis-tools
+# Electromagnetic-Transient-analysis-tools
 
 Curated list of power-systems **electromagnetic transient (EMT)** simulation tools.
 
@@ -23,7 +23,7 @@ Curated list of power-systems **electromagnetic transient (EMT)** simulation too
 
 - [**OpenModelica**](https://openmodelica.org/) + Modelica power-system libraries (library-dependent EMT capability)
 - [**GridLAB-D**](https://github.com/gridlab-d/gridlab-d) (distribution-focused dynamic simulation; some transient workflows)
-- [**OpenDSS**](https://github.com/tshort/OpenDSS) / [**DSS C-API**](https://github.com/dss-extensions/dss_capi) / [**OpenDSSDirect**](https://github.com/dss-extensions/OpenDSSDirect.py) (quasi-static with transient-related workflows for distribution studies)
+- [**OpenDSS**](https://github.com/epri-dev/OpenDSS) / [**DSS C-API**](https://github.com/dss-extensions/dss_capi) / [**OpenDSSDirect**](https://github.com/dss-extensions/OpenDSSDirect.py) (quasi-static with transient-related workflows for distribution studies)
 - [**DPsim**](https://github.com/sogno-platform/dpsim) (open-source dynamic power-system simulator with EMT-oriented capabilities)
 - [**ANDES**](https://github.com/CURENT/andes) (open-source power-system dynamics; mainly phasor-domain but often used in adjacent studies)
 - **GNU Octave + power-system transient scripts/toolboxes** (project-dependent)
